@@ -33,6 +33,8 @@ If you would like to ask questions or also translate this website, go to Chitali
 - **Blog newsletters (?)**
 - **Twitter previews**
 
+**DO NOT CREATE A TICKET OR ISSUE FOR THIS SITUATION. YOUR TICKET OR ISSUE WILL BE CLOSED WITHOUT REASON, AS IT ALREADY COUNTS AS ADDRESSED.**
+
 **THANK YOU,**
 **BOBUN-MIN, CHITALI AADHARA**
 
