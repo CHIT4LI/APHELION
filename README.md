@@ -20,21 +20,21 @@ While reviewing its code, please feel free to create a [pull request](https://gi
 If you would like to ask questions or also translate this website, go to Chitali's Discord server, [CHITALI'S VHS TAPE](https://discord.gg/jhpGKPJ5eM) and create a ticket.
 
     
-    **IMPORTANT:**
-    **Dear PERIHELION,**
+**IMPORTANT:**
+**Dear PERIHELION,**
 
-    **You may have already noticed that whenever opening the website, Github returns an error. This is because the website is going through a LARGE REVAMP, and has no estimated time of starting back up.**
+**You may have already noticed that whenever opening the website, Github returns an error. This is because the website is going through a LARGE REVAMP, and has no estimated time of starting back up.**
 
-    **THE TODO LIST**
-    - **Remove Reiki Leire**
-    - **Remove Akumu Yamiko**
-    - **Remove Miyamari**
-    - **Retire timelines**
-    - **Blog newsletters (?)**
-    - **Twitter previews**
+**THE TODO LIST**
+- **Remove Reiki Leire**
+- **Remove Akumu Yamiko**
+- **Remove Miyamari**
+- **Retire timelines**
+- **Blog newsletters (?)**
+- **Twitter previews**
 
-    **THANK YOU,**
-    **BOBUN-MIN, CHITALI AADHARA**
+**THANK YOU,**
+**BOBUN-MIN, CHITALI AADHARA**
 
 </p>
 <hr>
