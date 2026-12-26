@@ -19,7 +19,6 @@ While reviewing its code, please feel free to create a [pull request](https://gi
 
 If you would like to ask questions or also translate this website, go to Chitali's Discord server, [CHITALI'S VHS TAPE](https://discord.gg/jhpGKPJ5eM) and create a ticket.
 
-<sub>
     
     **IMPORTANT:**
     **Dear PERIHELION,**
@@ -36,7 +35,6 @@ If you would like to ask questions or also translate this website, go to Chitali
 
     **THANK YOU,**
     **BOBUN-MIN, CHITALI AADHARA**
-</sub>
 
 </p>
 <hr>
