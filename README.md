@@ -21,7 +21,7 @@ If you would like to ask questions or also translate this website, go to Chitali
 
 <hr>
     
-**IMPORTANT:**
+<h2 align="center"> **IMPORTANT:** </h2>
 
 **Dear PERIHELION,**
 
